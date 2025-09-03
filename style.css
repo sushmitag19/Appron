@@ -1,0 +1,776 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --body:rgb(249, 229, 164);
+    --extra:#6D4C41;
+}
+
+nav{
+    display: flex;
+    gap: 250px;
+    background-color: black;
+    height: 100px;
+    position:fixed;
+    width: 100%;
+    padding: 30px 50px;
+}
+.logo{
+    color: white;
+    font-family: 'Protest Riot', sans-serif;
+    padding-left: 100px;
+}
+nav ul{
+    display: flex;
+    gap: 100px;
+    list-style:none;
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 1.1rem;
+}
+
+.navbar > a{
+    text-decoration: none;
+    color: white;
+    font-size: 1.1rem;
+}
+.navbar > a:hover{
+    background-color: white;
+    color: black;
+}
+
+
+/* index.html */
+
+.container{
+    display: flex;
+    padding:200px 100px 0 100px;
+    background-color: var(--body);
+    gap: 100px;
+}
+.left{
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+}
+.left p{
+    font-size: 1.2rem;
+     font-family: 'Roboto', sans-serif;
+     font-weight: bold;
+}
+.left > h1{
+    font-family: 'Protest Riot', sans-serif;
+   font-size: 5rem;
+   line-height: 1;
+   margin-bottom: 20px;
+}
+.left > button{
+    width: 50%;
+    padding: 10px;
+    text-align: center;
+    background-color: black;
+    color: white;
+    font-family: 'Protest Riot', sans-serif;
+    border-radius: 50px;
+    font-size: 1.5rem;
+}
+.left > button:hover{
+    background-color: transparent;
+    color: black;
+    box-shadow: 10px 10px 10px white;
+}
+.right img{
+    height: 400px;
+    width: 400px;
+    border-radius: 50%;
+}
+
+
+.edge{
+    text-align: center;
+    padding-top: 50px;
+    background-color: var(--body);
+    padding-bottom: 30px;
+}
+.edge > h2{
+    font-size: 3rem;
+    font-family: 'Protest Revolution', sans-serif;
+}
+.edge > p{
+    font-size: 2rem;
+    margin-bottom: 30px;
+    margin-top: 20px;
+}
+.edge p span{
+    font-family: 'Protest Riot', sans-serif;
+    color: var(--extra);
+}
+
+.cards{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    background-color: var(--extra);
+    padding: 50px 0px;
+}
+#card{
+    background-color: rgb(255, 252, 240);
+    color: black;
+    width: 650px;
+    margin-left: 80px;
+    border-radius: 20px;
+    padding: 50px;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+i{
+    font-size: 2rem;
+}
+.card1 > h3{
+    font-family: 'Signika', sans-serif;
+    margin-top: 30px;
+    font-size: 2rem;
+}
+.card1 > p{
+    font-size: 1.5rem;
+}
+
+.card2 > img, .card3 > img, .card4 > img{
+    margin-top: 70px;
+}
+
+.pic{
+    display: flex;
+    justify-content: center;
+    gap: none;
+    margin-top: 70px;
+}
+.text{
+    padding: 40px;
+    background-color: var(--body);
+}
+.text > p{
+    font-size: 1.3rem;
+    margin-bottom: 30px;
+    margin-top: 30px;
+    font-family: 'Protest Strike', sans-serif;
+    font-weight: 500;
+}
+.text > h3{
+    font-size: 2rem;
+} 
+.text > h3 > span{
+    font-family: 'Protest Riot', sans-serif;
+}
+.reviews{
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 200px;
+    margin-top: 150px;
+}
+.rtext{
+height: 700px;
+width: 600px;
+}
+.rtext > p{
+    font-family: 'Signika', sans-serif;
+    font-size: 1.5rem;
+}
+.rtext > h1{
+    font-family: 'Protest Guerrilla', sans-serif;
+    font-size: 7rem;
+    margin-top: 50px;
+    line-height: 1;
+}
+.cus{
+    display: grid;
+    width: 600px;
+}
+#cus{
+    height: 300px;
+    width: 550px;
+    background-color:rgb(255, 252, 240);
+    color: black;
+    padding: 30px;
+    font-size: 1.3rem;
+}
+#cus2{
+    height: 180px;
+    width: 550px;
+    background-color:rgb(255, 252, 240);
+    color: black;
+    padding: 30px;
+    font-size: 1.3rem;
+    position: relative;
+    top: 5%;
+}
+#cus3{
+    height: 250px;
+    width: 550px;
+    background-color:rgb(255, 252, 240);
+    color: black;
+    padding: 30px;
+    font-size: 1.3rem;
+    position: relative;
+    top: 5%;
+}
+.cus1 > p > span, .cus2 > p > span, .cus3> p > span{
+    font-weight: 1000;
+}
+.cus1 > img, .cus2 > img, .cus3 > img{
+    margin-top: 30px;
+    margin-left: 10px;
+}
+.ctext{
+    width: 350px;
+    position: relative;
+    left: 18%;
+    top: -20%;
+    font-size: 1rem;
+}
+.ctext2{
+    width: 350px;
+    position: relative;
+    left: 18%;
+    top: -40%;
+    font-size: 1rem;
+}
+.lend2{
+    width: 550px;
+    border-top: 3px black dotted;
+    margin-top: 330px;
+}
+.get{
+    margin-top: 150px;
+    align-items: center;
+    margin-left: 430px;
+}
+.get > h1{
+    font-family: 'Protest Riot', sans-serif;
+    font-size: 5rem;
+}
+.get > button{
+    padding:15px 100px;
+    margin-top: 25px;
+    background-color: black;
+    color: white;
+    font-family: 'Protest Riot', sans-serif;
+    border-radius: 50px;
+    font-size: 1.5rem;
+    margin-left: 200px;
+}
+.get > button:hover{
+    background-color: white;
+    color: black;
+}    
+.get > p {
+    font-family: 'Signika', sans-serif;
+    font-size: 1.5rem;
+    margin-left: 235px;
+    margin-top: 30px;
+}
+.get > p > a{
+    text-decoration: underline;
+    color: black;
+}
+.get > p > a:hover{
+    color: blue;
+}
+
+/* footer  */
+
+footer{
+    height: 380px;
+    background-color: black;
+    color: white;
+    margin-top: 100px;
+    padding: 50px;
+}
+footer > hr{
+    width: 1250px;
+    margin-left: 80px;
+}
+.ftext1, .ftext2{
+    display: grid;
+    padding-left: 70px;
+}
+.ftext1 > a, .ftext2 > a{
+    text-decoration: none;
+    color: white;
+    padding-top: 10px; 
+    font-family: 'Signika', sans-serif;
+}
+.ftext1 > a:hover, .ftext2 > a:hover{
+    color:bisque;
+}
+.ftext{
+    display: flex;
+    padding-top: 50px;
+    font-size: 1rem;
+}
+.ftext > p{
+    width: 850px;
+    margin-left: 100px;
+    color: gray;
+    font-family: 'Signika', sans-serif;
+}
+.ftext > p > span{
+    font-weight: 800;
+}
+
+/* finance.html */
+
+.fcontainer{
+    padding: 130px 50px 50px 50px ;
+    margin-left: 50px;
+    display: flex;
+    gap: 100px;
+}
+.ff{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.ff > p{
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.3rem;
+}
+.ff > h2{
+    font-family: 'Protest Riot', sans-serif;
+    font-size: 5rem;
+    margin-bottom: 20px;
+    margin-top: 30px;
+}
+.btns{
+    margin-top: 40px;
+}
+.btns > .start{
+    padding:15px 90px;
+    margin-top: 25px;
+    background-color: black;
+    color: white;
+    font-family: 'Protest Riot', sans-serif;
+    border-radius: 50px;
+    font-size: 1.5rem;
+}
+.btns > .start:hover{
+     background-color: white;
+    color: black;
+}
+.btns > .book{
+    padding:15px 50px;
+    margin-top: 25px;
+    background-color: transparent;
+    border:1px solid gray;
+    color: black;
+    font-family: 'Protest Riot', sans-serif;
+    border-radius: 50px;
+    font-size: 1.5rem;
+    margin-left: 10px;
+}
+.btns > .book:hover{
+    background-color: rgba(166, 118, 52, 0.7);
+    box-shadow:  10px 10px rgba(256, 256, 256, 0.7) ;
+    color: rgb(249, 229, 164);
+}
+.circles{
+    margin-top: 100px;
+    display: flex;
+    gap: 100px;
+}
+.c1,.c2,.c3{
+    height: 180px;
+    width: 180px;
+    background-color: white;
+    border-radius:50% ;
+    margin-left: 180px;
+    text-align: center;
+}
+.c1 > h1, .c2 >h1, .c3 > h1{
+    font-family: 'Roboto', sans-serif;
+    font-size: 3rem;
+}
+.c2 > h1{
+    position: relative;
+    left: -30%;
+}
+.c1 > h1 > span, .c2 > h1 > span, .c3 > h1 > span{
+    font-family: 'Protest Riot', sans-serif;
+    font-size: 7rem;
+}
+.c1 > p, .c2 > p, .c3 > p{
+    font-family: 'Signika', sans-serif;
+    font-size: 1.5rem;
+    width: 350px;
+    position: relative;
+    left: -30%;
+}
+.tt > h1{
+    font-size: 3rem;
+    font-family: 'Protest Guerrilla', sans-serif;
+    text-align: center;
+    margin-top: 100px;
+}
+.tt1{
+    display: flex;
+    flex-wrap: wrap;
+}
+.tt1 > .card3 > img, .tt1 > .card4 > img{
+    position: relative;
+    top: -10%;
+}
+.ques > h1{
+    font-size: 3rem;
+    font-family: 'Protest Guerrilla', sans-serif;
+    text-align: center;
+    margin-top: 100px;
+}
+.table{
+    margin-top: 70px;
+    margin-left: 120px;
+    background-color: white;
+    border-radius: 50px;
+    width: 1250px;
+    height: 500px;
+    padding: 70px;
+}
+.table > .q1 > a, .table > .q2 > a, .table > .q3 > a, .table > .q4 > a{
+    text-decoration: none;
+    color: black;
+    font-family: 'Signika', sans-serif;
+    font-size: 2rem;
+    gap: 20px;
+    margin-left: 50px;
+}
+.dot{
+    width: 1100px;
+    border-top: 2px dotted black;
+    margin-top: 30px;
+    margin-bottom: 35px;
+}
+.fa-chevron-right{
+    margin-left: 650px;
+}
+.hh > h1{
+    font-family: 'Protest Riot', sans-serif;
+    margin-top: 140px;
+    font-size: 4rem;
+    margin-left: 480px;
+}
+.cc{
+    display: flex;
+}
+.cc > .card{
+    width: 100px;
+}
+.cc > iframe{
+    padding-top: 50px;
+}
+.cc > .card > h3{
+    font-family: 'Signika', sans-serif;
+    margin-top: 30px;
+    font-size: 2rem;
+}
+.cc > .card > p{
+    font-size: 1.5rem;
+    margin-top: 30px;
+}
+.cc > .card > img{
+    margin-left: 150px;
+}
+.cc > .card > h2{
+    font-family: 'Signika', sans-serif;
+    margin-top: 30px;
+    font-size: 2rem;
+    margin-left: 150px;
+}
+.cc > .card > a{
+    text-decoration: none;
+    font-family: 'Signika', sans-serif;
+    font-size: 1.5rem;
+    margin-top: 60px;
+    margin-left: 150px;
+}
+.table1{
+    margin-top: 70px;
+    margin-left: 120px;
+    background-color: white;
+    border-radius: 20px;
+    width: 1250px;
+    height: 150px;
+    padding:50px;
+}
+.table1 > .q2 > a{
+    text-decoration: none;
+    color: black;
+    font-family: 'Signika', sans-serif;
+    font-size: 2rem;
+    margin-left: 50px;
+}
+.ss{
+    padding-top: 100px;
+}
+.ss > h1{
+    font-family: 'Protest Riot', sans-serif;
+    margin-top: 140px;
+    font-size: 4rem;
+    margin-left: 480px;
+}
+.ss > p{
+    font-family: 'Signika', sans-serif;
+    font-size: 1.3rem;
+    text-align: center;
+    margin-top: 50px;
+}
+.ss1{
+    margin-top: 100px;
+    margin-left: 100px;
+    background-color: white;
+    color: black;
+    width: 1300px;
+    height: 650px;
+    border-radius: 50px;
+    padding: 50px;
+}
+.ss1 > h3{
+    font-family: 'Signika', sans-serif;
+    font-size: 2rem;
+    text-align:  center;
+}
+.dot1{
+    width: 1200px;
+    border-top: 3px dotted black;
+    margin-top: 30px;
+}
+.gg{
+    display: flex;
+    margin-top: 30px;
+    gap: 100px;
+    font-size: 1.5rem;
+    line-height: 50px;
+}
+.fa-circle-check{
+    margin-left: 50px;
+    color: rgb(98, 160, 4);
+}
+.gg > .g1 > h4{
+    font-weight: 1000;
+}
+.gg > .g1 > h5{
+    font-weight: 100;
+}
+.gg1{
+    margin-top: 40px;
+    display: flex;
+    margin-left: 100px;
+}
+.ss2{
+    background-color: white;
+    border-radius: 20px;
+    height: 270px;
+    width: 600px;
+    margin-top: 20px;
+    padding: 50px;
+}
+.ss2 > h3{
+    font-family: 'Signika', sans-serif;
+    font-size: 2rem;
+}
+.ss2 > p{
+    font-family: 'Signika', sans-serif;
+    font-size: 1.3rem;
+    margin-top: 20px;
+    font-weight: 10;
+}
+.g3{
+    height: 560px;
+    background-color: white;
+    width: 650px;
+    border-radius: 20px;
+    margin-left: 30px;
+    margin-top: 20px;
+}
+.g3 > img{
+    margin:100px;
+}
+.table2{
+    margin-top: 40px;
+    margin-left: 120px;
+    background-color: white;
+    border-radius: 20px;
+    width: 1250px;
+    height: 150px;
+    padding:50px;
+}
+.table2 > .q1 > a{
+    text-decoration: none;
+    color: black;
+    font-family: 'Signika', sans-serif;
+    font-size: 2rem;
+    margin-left: 50px;
+}
+.table2 > .q1 > a > .fa-chevron-right{
+    margin-left: 850px;
+}
+.gg3 > h1{
+    font-family: 'Protest Riot', sans-serif;
+    margin-top: 100px;
+    font-size: 4rem;
+    margin-left: 480px;
+}
+.pr{
+    padding: 130px;
+    margin-left: 110px;
+    display: flex;
+    flex-wrap: wrap;
+    gap:100px;
+}
+.pr1{
+    width: 600px;
+}
+.pr1 > p{
+    font-family: 'Signika', sans-serif;
+    font-size: 1.3rem;
+}
+.pr1 > h1{
+    font-family: 'Protest Riot', sans-serif;
+    margin-top: 30px;
+    font-size: 5rem;
+}
+.pr1 > h5{
+    font-family: 'Signika', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 100;
+    margin-top: 30px;
+}
+.pr1 > button{
+    padding:15px 100px;
+    margin-top: 35px;
+    background-color: black;
+    color: white;
+    font-family: 'Protest Riot', sans-serif;
+    border-radius: 50px;
+    font-size: 1.5rem;
+}
+.pr1 > button:hover{
+    background-color: rgba(0, 0, 0, 0.7);
+    box-shadow:  10px 10px rgba(256, 256, 256, 0.7) ;
+    color: rgb(249, 229, 164);
+}
+.lend4{
+    width: 600px;
+    border-top: 3px black dotted;
+    margin-left: 100px;
+}
+.pr2{
+    display: flex;
+    flex-wrap: wrap;
+}
+.pr3{
+    margin-top: 30px;
+    margin-left: 100px;
+    display: flex;
+    flex-wrap: wrap;
+    background-color: white;
+    width: 1300px;
+    height: 500px;
+    border-radius: 50px;
+}
+.prtext{
+    margin-top: 140px;
+    margin-left: 70px;
+    width: 500px;
+}
+.prtext > h3{
+    font-family: 'Protest Strike', sans-serif;
+    margin-top: 30px;
+    font-size: 2rem;
+    font-weight: 10;
+} 
+.prtext > p{
+    font-family: 'Signika', sans-serif;
+    font-weight: 100;
+    font-size: 1.3rem;
+}
+.prtext > p > a{
+    margin-top: 20px;
+    color: black;
+}
+.pc{
+    display: flex;
+    flex-wrap: wrap;
+}
+.pc > .card1 > img, .pc > .card2 > img, .pglobal > .card1 > img, .pglobal > .car2 > img, .pglobal > .card3 > img{
+    position: relative;
+    top: -10%;
+    left: -5%;
+}
+.pg2{
+    margin-top:30px ;
+    margin-left: 80px;
+    background-color: white;
+    width: 1390px;
+    border-radius: 20px;
+    height: 500px;
+}
+.pg2 > h3{
+    font-family: 'Signika', sans-serif;
+    padding-top: 90px;
+    font-size: 2rem;
+    margin-left: 520px;
+}
+.pg2 > h3 > .fa-question{
+    margin-right: 30px;
+}
+.logos{
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 250px;
+    margin-top: 60px;
+    gap: 30px;
+}
+.lo1{
+    width: 250px;
+    text-align: center;
+    font-size: 1.4rem;
+}
+.lo1 > p{
+    margin-top: 30px;
+}
+.pri > h1{
+    font-family: 'Protest Riot', sans-serif;
+   font-size: 5rem;
+   line-height: 1;
+   margin:150px 0 0 530px;
+}
+.buttons{
+    background-color: rgba(0, 0, 0, 0.1);
+    border: 2px solid transparent;
+    width: 400px;
+    margin-left: 500px ;
+    margin-top: 50px;
+    border-radius: 10px;
+    height: 50px;
+}
+.buttons > button{
+    padding: 10px 30px;
+    border-radius: 10px;
+    background-color: transparent;
+    margin:2px 2px;
+    border-color: transparent;
+    cursor: pointer;
+}
+#bb{
+    font-size: 0.375cm;
+}
+.buttons > button:hover{
+    background-color: white;
+}
+.buttons > .bb{
+    padding: 10px 60px;
+}
